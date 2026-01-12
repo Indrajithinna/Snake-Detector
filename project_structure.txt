@@ -1,0 +1,20 @@
+Project Structure: Snake Detector
+
+D:\ct\Finalyear project\Snake detector\
+│
+├── Alert_System.py        - Main webcam script (Selenium alerts)
+├── AlertSystem.py         - Video processing script (PyWhatKit alerts)
+├── detection.py           - Core detection & classification script
+├── ModelTrain.py          - Training configuration script
+├── data.yaml              - YOLO dataset mapping
+├── yolov8n.pt             - Base YOLOv8 model
+├── alarm.mp3              - Audio alert sound
+├── chromedriver.exe       - Selenium WebDriver for Chrome
+│
+├── Dataset/               - YOLO format training data (train/val/test)
+├── DataSets/              - Supplementary training data
+├── DetectedSnakes/        - Output folder for detected images
+├── ImageDetected/         - Output folder for alert images
+├── runs/                  - Training results, weights, and metrics
+├── videos/                - Input and processed video files
+└── snake_alerts/          - Record of alerts sent

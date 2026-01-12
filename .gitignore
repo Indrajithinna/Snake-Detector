@@ -1,0 +1,28 @@
+# Python bytecode
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# Models and Weights (keeping these since it's a small internal project, but usually excluded)
+# runs/
+# yolov8n.pt
+
+# Dataset folders (Often very large, usually excluded from GitHub)
+# Dataset/
+# DataSets/
+
+# Screenshots/Detections
+DetectedSnakes/
+ImageDetected/
+snake_alerts/
+IMAGE_DIR/
+
+# Driver/System files
+chromedriver.exe
+chromedriver-win64/
+
+# Local configuration
+.idea/
+.vscode/
+venv/
+.env
