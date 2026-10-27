@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['Non-Venomous Snake', 'Venomous Snake']
+
+roboflow:
+  workspace: bohol-island-state-university-0mlwj
+  project: snakes-lbp79
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/bohol-island-state-university-0mlwj/snakes-lbp79/dataset/1

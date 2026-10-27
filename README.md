@@ -62,7 +62,16 @@ Processes stored video files and sends background WhatsApp messages.
 - **Script:** `AlertSystem.py`
 - **Setup:** Place videos in the `videos/` folder and update the filename in the script.
 
-#### **C. Basic Detection & Classification**
+#### **C. 🆕 Web Dashboard (Smart Monitor)**
+The ultimate control center for snake detection.
+- **Script:** `dashboard.py`
+- **Run Command:** `streamlit run dashboard.py`
+- **New Features:** 
+  - **📊 Analytics Tab:** View graphs of snake activity by hour.
+  - **📱 Telegram Alerts:** Receive instant photos on your phone (configure in Settings tab).
+  - **Live Monitor:** Real-time feed with audio alarms.
+
+#### **D. Basic Detection & Classification**
 A standalone script to detect and categorize snakes as Venomous or Non-Venomous.
 - **Script:** `detection.py`
 

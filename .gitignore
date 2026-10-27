@@ -21,8 +21,15 @@ IMAGE_DIR/
 chromedriver.exe
 chromedriver-win64/
 
-# Local configuration
+# Local configuration & environments
 .idea/
 .vscode/
 venv/
+.venv/
 .env
+
+# Temp files and videos
+temp_val_data.yaml
+videos/output_detection.mp4
+videos/temp_upload.mp4
+
